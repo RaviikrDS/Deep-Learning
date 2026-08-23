@@ -1,4 +1,4 @@
-# Deep Learning for AI/ML Interviews
+# Deep Learning
 
 A structured revision guide covering the most important **Deep Learning concepts, architectures**.
 ---
